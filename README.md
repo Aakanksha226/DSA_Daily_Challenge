@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/1143-longest-common-subsequence) |
 | [2409-count-days-spent-together](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0647-palindromic-substrings) |
 | [1048-longest-string-chain](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Longest Common Subsequence
 |  |
 | ------- |
