@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0062-unique-paths) |
 | [0836-rectangle-overlap](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0836-rectangle-overlap) |
 | [2409-count-days-spent-together](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/2409-count-days-spent-together) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0005-longest-palindromic-substring) |
+| [0062-unique-paths](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0300-longest-increasing-subsequence) |
@@ -172,4 +174,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0005-longest-palindromic-substring) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Aakanksha226/DSA_Daily_Challenge/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
